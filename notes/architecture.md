@@ -67,6 +67,24 @@
   conversion steps: fewer fans and PSUs, higher reliability, less heat,
   better efficiency and a smaller footprint.
 
+## Schneider Electric WP157: UPS eco-mode
+- A double-conversion UPS has a rectifier (AC → DC) and an inverter
+  (DC → AC), with the battery on the DC link between them. A static bypass
+  switch provides a direct path from input to output.
+- **Online mode (normal):** the load always runs through the rectifier and
+  inverter; the bypass is only used during a fault.
+- **Eco-mode:** the load runs through the bypass (raw grid power) and the
+  inverter only takes over when a problem is detected.
+- Double-conversion efficiency is 94–97%; the bypass path is 98–99%.
+- Few operators use eco-mode: switching to the inverter takes 1–16 ms,
+  during which the load is exposed to the problem. There are also
+  reliability risks (thermal shock, battery cycling, fault clearing).
+  **So my base case is double conversion.**
+- UPS losses also cost cooling energy: cooling energy = loss ÷ COP of the
+  cooling plant (COP typically 2–6).
+- The % saving in total facility energy is slightly *less* than the %
+  UPS efficiency improvement. Overstating this is a common mistake.
+
 ## Claims to check
 | Claim | Source |
 |---|---|
@@ -86,6 +104,10 @@
 - What do POS, RTN and PE stand for exactly? (Not defined in NVIDIA article 2.)
 - Why do NVIDIA articles 1 and 2 give different figures (85% vs 157%) for
   extra power through the same conductor?
+- What replaces the UPS's backup role in the 800 VDC chain? (NVIDIA
+  article 2 mentions energy storage on the DC side.)
+- How does UPS efficiency vary with load? WP157 gives no curve, so I need
+  a UPS datasheet.
 
 ## Sources
 - NVIDIA, "NVIDIA 800 VDC Architecture Will Power the Next Generation of
@@ -99,3 +121,6 @@
   (accessed 7 Dec 2026)
 - Robb, D., "Data Centers Are Transitioning From AC to DC", IEEE Spectrum,
   https://spectrum.ieee.org/data-center-dc-2676581047 (accessed 7 Dec 2026)
+- Rasmussen, N., "Eco-mode: Benefits and Risks of Energy-saving Modes of
+  UPS Operation", Schneider Electric White Paper 157, Rev 3 (2014)
+  (accessed 7 Dec 2026)

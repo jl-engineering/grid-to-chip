@@ -1,0 +1,28 @@
+category,parameter,value,unit,source,notes
+design,rack_power,1,MW,Project scope,design case for all comparisons
+design,power_factor_ac,0.95,-,Self-test placeholder,needs a real PSU datasheet value
+grid,mv_grid_voltage_nvidia,13.8,kV,"NVIDIA Technical Blog, ""NVIDIA 800 VDC Architecture Will Power the Next Generation of AI Factories""",US value; AC input to 800 VDC rectifiers
+grid,mv_grid_voltage_min,1,kV,"Robb, IEEE Spectrum, ""Data Centers Are Transitioning From AC to DC""",medium-voltage range low
+grid,mv_grid_voltage_max,35,kV,"Robb, IEEE Spectrum, ""Data Centers Are Transitioning From AC to DC""",medium-voltage range high
+ac_chain,lv_ac_voltage_au,400,V,AS 60038 (not yet read),Australian nominal; 230 V phase
+ac_chain,lv_ac_voltage_us_legacy,415,V,"NVIDIA Technical Blog, ""NVIDIA 800 VDC Architecture Will Power the Next Generation of AI Factories""; Robb, IEEE Spectrum",used in NVIDIA and IEEE comparisons
+ac_chain,lv_ac_voltage_us,480,V,"Robb, IEEE Spectrum, ""Data Centers Are Transitioning From AC to DC""",US value
+ac_chain,in_rack_dc_voltage,54,V,"NVIDIA Technical Blog, ""NVIDIA 800 VDC Architecture Will Power the Next Generation of AI Factories""; Robb, IEEE Spectrum",PSU output and in-rack busbar
+ac_chain,in_rack_54v_practical_limit,200,kW,"NVIDIA Technical Blog, ""NVIDIA 800 VDC Architecture Will Power the Next Generation of AI Factories""",54 V hits physical limits above this
+ac_chain,busbar_copper_per_1mw_rack_54v,200,kg,"NVIDIA Technical Blog, ""NVIDIA 800 VDC Architecture Will Power the Next Generation of AI Factories""",at 54 VDC
+ac_chain,busbar_copper_per_1gw_dc_54v,200000,kg,"NVIDIA Technical Blog, ""NVIDIA 800 VDC Architecture Will Power the Next Generation of AI Factories""",rack busbars only
+ac_chain,busbar_rack_space_54v,64,U,"NVIDIA Technical Blog, ""NVIDIA 800 VDC Architecture Will Power the Next Generation of AI Factories""",Kyber at MW scale
+ups,ups_eff_double_conversion_min,94,%,"Rasmussen, Schneider Electric WP157 Rev 3, p.4",base case range low
+ups,ups_eff_double_conversion_max,97,%,"Rasmussen, Schneider Electric WP157 Rev 3, p.4",base case range high
+ups,ups_eff_bypass_min,98,%,"Rasmussen, Schneider Electric WP157 Rev 3, p.4",eco-mode sensitivity only
+ups,ups_eff_bypass_max,99,%,"Rasmussen, Schneider Electric WP157 Rev 3, p.4",eco-mode sensitivity only
+ups,ups_eff_example_online_50pct,96,%,"Rasmussen, Schneider Electric WP157 Rev 3, p.7",modern UPS at 50% load
+ups,ups_eff_example_eco_50pct,98.5,%,"Rasmussen, Schneider Electric WP157 Rev 3, p.7",modern UPS at 50% load
+dc_chain,dc_distribution_voltage,800,V,"NVIDIA Technical Blog, ""NVIDIA 800 VDC Architecture Will Power the Next Generation of AI Factories""; NVIDIA Technical Blog, ""Building the 800 VDC Ecosystem for Efficient, Scalable AI Factories""; Robb, IEEE Spectrum",facility-wide DC bus
+dc_chain,dc_conductors,3,wires,"NVIDIA Technical Blog, ""Building the 800 VDC Ecosystem for Efficient, Scalable AI Factories""","POS, RTN, PE (not defined in source)"
+dc_chain,llc_converter_ratio,64,:1,"NVIDIA Technical Blog, ""Building the 800 VDC Ecosystem for Efficient, Scalable AI Factories""",800 V to 12 V in one stage next to the GPU
+dc_chain,llc_converter_output,12,V,"NVIDIA Technical Blog, ""Building the 800 VDC Ecosystem for Efficient, Scalable AI Factories""",Kyber rack
+cooling,cooling_cop_min,2,-,"Rasmussen, Schneider Electric WP157 Rev 3, p.7 fn.3",marginal COP of cooling plant
+cooling,cooling_cop_max,6,-,"Rasmussen, Schneider Electric WP157 Rev 3, p.7 fn.3",marginal COP of cooling plant
+load,rack_load_swing_min,30,%,"NVIDIA Technical Blog, ""Building the 800 VDC Ecosystem for Efficient, Scalable AI Factories""",swings to 100% and back in milliseconds (Part B)
+load,rack_load_swing_max,100,%,"NVIDIA Technical Blog, ""Building the 800 VDC Ecosystem for Efficient, Scalable AI Factories""",swings in milliseconds (Part B)
