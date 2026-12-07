@@ -1,5 +1,8 @@
 # Power chains: current vs 800 VDC
 
+![Current AC power chain](../figures/800VDC-power-chain-diagram.pngCurrentAC-power-chain.png)
+![800 VDC power chain](../figures/800VDC-power-chain-diagram.png)
+
 ## NVIDIA article 1: 800 VDC architecture
 - The traditional 54 V in-rack power distribution is designed for kW loads,
   not MW loads. It approaches its physical limits as racks pass 200 kW.
