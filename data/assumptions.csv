@@ -26,3 +26,9 @@ cooling,cooling_cop_min,2,-,"Rasmussen, Schneider Electric WP157 Rev 3, p.7 fn.3
 cooling,cooling_cop_max,6,-,"Rasmussen, Schneider Electric WP157 Rev 3, p.7 fn.3",marginal COP of cooling plant
 load,rack_load_swing_min,30,%,"NVIDIA Technical Blog, ""Building the 800 VDC Ecosystem for Efficient, Scalable AI Factories""",swings to 100% and back in milliseconds (Part B)
 load,rack_load_swing_max,100,%,"NVIDIA Technical Blog, ""Building the 800 VDC Ecosystem for Efficient, Scalable AI Factories""",swings in milliseconds (Part B)
+transformer,tx_rated_power,2000,kVA,"Siemens GEAFOL Neo/CARECO catalogue, p.6, https://assets.new.siemens.com/siemens/assets/api/uuid:87d559ac-1ef0-4230-bff6-8ecd2897827a/gzbianyaqi.pdf (accessed 2026-12-09)",cast-resin dry type; 11 kV / 0.4 kV
+transformer,tx_hv_voltage,11,kV,"Siemens GEAFOL Neo/CARECO catalogue, p.6",primary
+transformer,tx_lv_voltage,0.4,kV,"Siemens GEAFOL Neo/CARECO catalogue, p.6",secondary
+transformer,tx_no_load_loss,3.05,kW,"Siemens GEAFOL Neo/CARECO catalogue, p.6",P_core; fixed at any load
+transformer,tx_load_loss,14.45,kW,"Siemens GEAFOL Neo/CARECO catalogue, p.6",P_SC at rated current; 120 °C winding temp
+transformer,tx_impedance,6,%,"Siemens GEAFOL Neo/CARECO catalogue, p.6",voltage drop and fault current only; not used for losses
